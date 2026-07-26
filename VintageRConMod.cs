@@ -16,7 +16,7 @@ using Vintagestory.Server;
 [assembly: ModInfo("VintageRCon",
         Authors = new string[] { "Shijikori" },
         Description = "Provides a Source RCON server for server remote management and administration.",
-        Version = "2.0.2")]
+        Version = "2.0.3")]
 namespace VintageRCon
 {
     //An RCON Packet object

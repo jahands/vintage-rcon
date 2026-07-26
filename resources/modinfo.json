@@ -2,11 +2,11 @@
     "type": "code",
     "name": "VintageRCon",
     "modid": "vintagercon",
-    "version": "2.0.2",
+    "version": "2.0.3",
     "description": "Source RCON for VintageStory Server",
     "authors": [ "Shijikori" ],
     "side": "server",
     "dependencies": {
-        "game": "1.21.0"
+        "game": "1.22.0"
     }
 }
